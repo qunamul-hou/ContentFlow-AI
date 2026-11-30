@@ -1,0 +1,81 @@
+{
+  "vision_model": "gemma4:e4b",
+  "copy_model": "qwen3:4b",
+  "total_products": 12,
+  "generated_ok": 12,
+  "failed": 0,
+  "status_breakdown": {
+    "generated": 10,
+    "needs_review": 2,
+    "failed": 0
+  },
+  "videos_rendered_and_verified": 12,
+  "vision_claims_stripped_items": 0,
+  "audit_warnings_items": 0,
+  "missing_facts_flagged_items": 12,
+  "latency_s": {
+    "vision_p50": 6.603,
+    "vision_p95": 6.925,
+    "copy_p50": 9.439,
+    "copy_p95": 9.676,
+    "render_p50": 0.726,
+    "render_p95": 0.781
+  },
+  "workflow_check": {
+    "reviewed_approved": 12,
+    "scheduled": 6,
+    "due_reminders_first_scan": 6,
+    "due_reminders_second_scan": 0,
+    "dashboard": {
+      "total_briefs": 12,
+      "status_counts": {
+        "published_logged": 4,
+        "scheduled": 2,
+        "approved": 6
+      },
+      "metrics_totals": {
+        "published": 4,
+        "impressions": 23500,
+        "views": 6830,
+        "interactions": 1026,
+        "dm_inquiries": 55,
+        "avg_engagement_rate": 0.1502,
+        "avg_dm_rate": 0.0081
+      },
+      "by_category": {
+        "对戒": {
+          "count": 1,
+          "views": 1850,
+          "interactions": 264,
+          "dm_inquiries": 15,
+          "engagement_rate": 0.1427,
+          "dm_rate": 0.0081
+        },
+        "珍珠项链": {
+          "count": 1,
+          "views": 1520,
+          "interactions": 223,
+          "dm_inquiries": 11,
+          "engagement_rate": 0.1467,
+          "dm_rate": 0.0072
+        },
+        "彩色宝石戒指": {
+          "count": 1,
+          "views": 2340,
+          "interactions": 401,
+          "dm_inquiries": 22,
+          "engagement_rate": 0.1714,
+          "dm_rate": 0.0094
+        },
+        "手镯": {
+          "count": 1,
+          "views": 1120,
+          "interactions": 138,
+          "dm_inquiries": 7,
+          "engagement_rate": 0.1232,
+          "dm_rate": 0.0063
+        }
+      }
+    }
+  }
+}
